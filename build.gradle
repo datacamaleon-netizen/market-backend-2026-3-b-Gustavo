@@ -18,7 +18,7 @@ repositories {
 }
 
 dependencies {
-	// CAMBIA LA LÍNEA DE ABAJO (agregando "-web" al final)
+
 	implementation 'org.springframework.boot:spring-boot-starter-web'
 	implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
 
