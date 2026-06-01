@@ -69,6 +69,13 @@ public class Producto {
         return estado;
     }
 
+    //Relacion con categoria
+    //muchos productos pueden permanecer a una categoria
+    @ManyToOne
+    @JoinColumn(name = "id_categoria",
+    insertable = false, updatable = false)
+    private Categoria categoria;
+
     public void setEstado(Boolean estado) {
         this.estado = estado;
     }

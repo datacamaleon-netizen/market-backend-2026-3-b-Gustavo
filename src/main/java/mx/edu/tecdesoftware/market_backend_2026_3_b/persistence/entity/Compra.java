@@ -1,6 +1,7 @@
 package mx.edu.tecdesoftware.market_backend.persistence.entity;
 
 import jakarta.persistence.*;
+import mx.edu.tecdesoftware.market_backend_2026_3_b.persistence.entity.Cliente;
 
 import java.time.LocalDateTime;
 
@@ -24,6 +25,9 @@ public class Compra {
     private String comentario;
 
     private String estado;
+    @ManyToOne
+    @JoinColumn(name = "id_cliente", insertable = false, updatable = false )
+    private Cliente cliente;
 
 
 }
