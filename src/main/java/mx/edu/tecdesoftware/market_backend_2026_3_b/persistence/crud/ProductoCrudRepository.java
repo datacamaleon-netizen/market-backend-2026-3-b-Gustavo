@@ -16,7 +16,7 @@ public interface ProductoCrudRepository
     order BY Nombre ASC
 
      */
-    List<Producto> findByCantidadOrderByNombreAsc(int idCategoria);
+    List<Producto> findByIdCategoriaOrderByNombreAsc(int idCategoria);
 
     Optional<List<Producto>> findByCantidadStockLessThanAndEstado(int cantidad, boolean estado);
 }

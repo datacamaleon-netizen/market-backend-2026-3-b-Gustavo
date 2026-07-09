@@ -19,7 +19,7 @@ public class Cliente {
     private String correoElectronico;
 
     @OneToMany(mappedBy = "cliente")
-    private List<mx.edu.tecdesoftware.market_backend.persistence.entity.Compra> compras;
+    private List<Compra> compras;
 
     public Integer getId() {
         return id;

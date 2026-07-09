@@ -18,7 +18,7 @@ public class ProductoRepository {
 
     // //Obtener productos por categoría
     public List<Producto> getByCategoria(int idCategoria) {
-        return productoCrudRepository.findByCantidadOrderByNombreAsc(idCategoria);
+        return productoCrudRepository.findByIdCategoriaOrderByNombreAsc(idCategoria);
     }
 
     // //Obtener productos escasos
